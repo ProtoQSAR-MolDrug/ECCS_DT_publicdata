@@ -1,8 +1,8 @@
 # ECCS-DT: Dataset Curation Scripts
 
-This repository contains scripts used to curate the datasets for the passive permeability QSAR model incorporated into ECCS-DT (Extended Clearance Classification System Decision Tree). It accompanies the manuscript **The Way Out: Implementation of an ECCS-based tool for predicting xenobiotic major elimination pathways** by Enrique Llobet-Serra, Rita Ortega-Vallbona, Jessica Coto Palacio, Susana Proença, Domenico Gadaleta, Rafael Gozalbes, Eva Serrano-Candelas. Paper in preparation.
+This repository contains scripts used to curate the datasets for the passive permeability QSAR model incorporated into ECCS-DT (Extended Clearance Classification System Decision Tree) as well as the modelling files. It accompanies the manuscript **The Way Out: Implementation of an ECCS-based tool for predicting xenobiotic major elimination pathways** by Enrique Llobet-Serra, Rita Ortega-Vallbona, Jessica Coto Palacio, Susana Proença, Domenico Gadaleta, Rafael Gozalbes, Eva Serrano-Candelas. Paper in preparation.
 
-The repository documents the dataset curation stage of the workflow. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DT).
+The repository documents the dataset curation stage of the workflow and provides the files used in the modelling step. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DT).
 
 ## Contents
 
@@ -17,7 +17,7 @@ The repository documents the dataset curation stage of the workflow. The ECCS-DT
 
 ECCS-DT assigns compounds to Extended Clearance Classification System classes using molecular weight, ionisation state at physiological pH and passive permeability. When a passive permeability value is not provided, the web tool can estimate it using a QSAR model.
 
-The scripts in this repository were used to prepare the datasets for development and evaluation of that QSAR model. They are provided to document the curation procedures reported in the manuscript and to support inspection of the resulting datasets.
+The scripts in this repository were used to prepare the datasets for development and evaluation of that QSAR model and the files inside model_files folder were used to develop the model. They are provided to document the curation and modeling procedures reported in the manuscript and to support inspection of the resulting datasets.
 
 ## Files and usage
 
@@ -30,6 +30,16 @@ The scripts are run in numerical order from the `Curation_scripts/` directory. T
 | `step3_combinedatasets.py` | The two curated dataset `.csv` files | Merges records by SMILES, compares permeability classes for compounds present in both datasets and excludes conflicting classifications from the final dataset. Writes the merged analysis, final dataset and comparison figure to `data/results_merge/`. |
 
 The `_retrievedSMILES.csv` files are the starting inputs for these scripts. The process to obtain these files from the original datasets is described in their corresponding README files. 
+
+Files inside model_files are the following:
+
+| File | Description |
+| --- | --- |
+| TK_MDCKIILE_pH7.4-descriptors-train.txt | Molecular structures, calculated descriptors, experimental and predicted y values for the training set |
+| TK_MDCKIILE_pH7.4-descriptors-test.txt | Molecular structures, calculated descriptors, experimental and predicted y values for the test set |
+| TK_MDCKIILE_pH7.4-train_set.imp | Imputing parameters based on training set |
+| TK_MDCKIILE_pH7.4-train_set.sca | Scaling parameters based on training set |
+| TK_MDCKIILE_pH7.4.sav | Saved model file containing the trained model |
 
 ## Dependencies
 
@@ -48,7 +58,7 @@ The dataset curation scripts were run with Python 3.13 and the following package
 
 ## Scope and availability
 
-This repository contains the dataset curation scripts, the input datasets with retrieved SMILES, the intermediate datasets and the curated outputs used to develop the passive permeability QSAR model. The steps used to retrieve SMILES from compound names is not included and will be documented separately in the corresponding file's directory.
+This repository contains the dataset curation scripts, the input datasets with retrieved SMILES, the intermediate datasets, the curated outputs and the final files used to develop the passive permeability QSAR model. The steps used to retrieve SMILES from compound names is not included and will be documented separately in the corresponding file's directory.
 
 ProtoQSAR’s proprietary descriptor calculation, feature selection and model development code is not included. The modelling methods and selected descriptors are reported in the accompanying manuscript.
 
