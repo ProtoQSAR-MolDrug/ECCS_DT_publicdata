@@ -29,8 +29,8 @@ The scripts are run in numerical order from the `Curation_scripts/` directory. T
 | `step2_cleaning_and_sanizitation.py` | Each dataset’s `-preprocessed.csv` file | Assigns a permeability class using a threshold of 5 for `Original_VALUE`; sanitises SMILES, removes salts and compounds outside the permitted atom set, resolves duplicate structures and separates mixtures. Writes a curated `.csv` file for each dataset and, where applicable, files for manual review. |
 | `step3_combinedatasets.py` | The two curated dataset `.csv` files | Merges records by SMILES, compares permeability classes for compounds present in both datasets and excludes conflicting classifications from the final dataset. Writes the merged analysis, final dataset and comparison figure to `data/results_merge/`. |
 
-The `_retrievedSMILES.csv` files are the starting inputs for these scripts. 
-[DESCRIBE HERE the preceding extraction of data from the publications and retrieval of SMILES from compound names]
+The `_retrievedSMILES.csv` files are the starting inputs for these scripts. The process to obtain these files from the original datasets is described in their corresponding README files. 
+
 ## Dependencies
 
 The dataset curation scripts were run with Python 3.13 and the following packages:
@@ -59,4 +59,4 @@ Llobet-Serra E., Ortega-Vallbona R., Coto Palacio J., Proença S., Gadaleta D., 
 
 ## Licence
 
-**[Insert the applicable licence and link to the `LICENSE` file, if one is included. Do not retain this section as an MIT licence statement unless that licence has been approved for these scripts.]**
+This project is licensed under the MIT License. See the LICENSE file for details.
