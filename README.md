@@ -2,7 +2,7 @@
 
 This repository contains scripts used to curate the datasets for the passive permeability QSAR model incorporated into ECCS-DT (Extended Clearance Classification System Decision Tree). It accompanies the manuscript **The Way Out: Implementation of an ECCS-based tool for predicting xenobiotic major elimination pathways** by Enrique Llobet-Serra, Rita Ortega-Vallbona, Jessica Coto Palacio, Susana Proença, Domenico Gadaleta, Rafael Gozalbes, Eva Serrano-Candelas. Paper in preparation.
 
-The repository documents the dataset curation stage of the workflow. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DTpredictions).
+The repository documents the dataset curation stage of the workflow. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DT).
 
 ## Contents
 
