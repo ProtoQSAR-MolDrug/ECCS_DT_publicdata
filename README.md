@@ -44,6 +44,7 @@ The dataset curation scripts were run with Python 3.13 and the following package
 | SciPy | 1.17 |
 | Seaborn | 0.13 |
 | Matplotlib | 3.10 |
+| python | 3.13.15 |
 
 ## Scope and availability
 
