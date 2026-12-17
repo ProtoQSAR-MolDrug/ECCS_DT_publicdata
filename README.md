@@ -48,7 +48,7 @@ The dataset curation scripts were run with Python 3.13 and the following package
 
 ## Scope and availability
 
-This repository contains the dataset curation scripts the input datasets with retrieved SMILES, the intermediate datasets and the curated outputs used to develop the passive permeability QSAR model. The steps used to retrieve SMILES from compound names is not included and will be documented separately in the corresponding file's directory.
+This repository contains the dataset curation scripts, the input datasets with retrieved SMILES, the intermediate datasets and the curated outputs used to develop the passive permeability QSAR model. The steps used to retrieve SMILES from compound names is not included and will be documented separately in the corresponding file's directory.
 
 ProtoQSAR’s proprietary descriptor calculation, feature selection and model development code is not included. The modelling methods and selected descriptors are reported in the accompanying manuscript.
 
