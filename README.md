@@ -1,8 +1,8 @@
-# ECCS-DT: Dataset Curation Scripts
+# ECCS-DT: Dataset Curation Scripts and QSAR model
 
-This repository contains scripts used to curate the datasets for the passive permeability QSAR model incorporated into ECCS-DT (Extended Clearance Classification System Decision Tree) as well as the modelling files. It accompanies the manuscript **The Way Out: Implementation of an ECCS-based tool for predicting xenobiotic major elimination pathways** by Enrique Llobet-Serra, Rita Ortega-Vallbona, Jessica Coto Palacio, Susana Proença, Domenico Gadaleta, Rafael Gozalbes, Eva Serrano-Candelas. Paper in preparation.
+This repository contains scripts used to curate the datasets for the passive permeability QSAR model incorporated into ECCS-DT (Extended Clearance Classification System Decision Tree), as well as the modelling files. It accompanies the manuscript **The Way Out: Implementation of an ECCS-based tool for predicting xenobiotic major elimination pathways** by Enrique Llobet-Serra, Rita Ortega-Vallbona, Jessica Coto Palacio, Susana Proença, Domenico Gadaleta, Rafael Gozalbes, Eva Serrano-Candelas. Paper in preparation.
 
-The repository documents the dataset curation stage of the workflow and provides the files used in the modelling step. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DT).
+The repository documents the dataset curation stage of the workflow and provides the files used in the modelling step and the resulting QSAR model. The ECCS-DT tool is available at [ChemoPredictionSuite](https://chemopredictionsuite.com/ECCS-DT).
 
 ## Contents
 
@@ -17,11 +17,14 @@ The repository documents the dataset curation stage of the workflow and provides
 
 ECCS-DT assigns compounds to Extended Clearance Classification System classes using molecular weight, ionisation state at physiological pH and passive permeability. When a passive permeability value is not provided, the web tool can estimate it using a QSAR model.
 
-The scripts in this repository were used to prepare the datasets for development and evaluation of that QSAR model and the files inside model_files folder were used to develop the model. They are provided to document the curation and modeling procedures reported in the manuscript and to support inspection of the resulting datasets.
+The files in this repository are provided to document the curation and modeling procedures reported in the manuscript and to support inspection of the resulting datasets. they are distributed in three directories: 
+* "Curation_scripts" contains the scripts used to prepare the datasets for development and evaluation of that QSAR model.
+* "data" contains the initial datasets and resulting datasets from the curation process.
+* "model_files" contains the files used to develop the model and generated from the development process. They are provided to document the curation and modeling procedures reported in the manuscript and to support inspection of the resulting datasets.
 
 ## Files and usage
 
-The scripts are run in numerical order from the `Curation_scripts/` directory. They process the Esaki 2024 and Varma 2012 MDCKII-LE datasets.
+The curation scripts are run in numerical order from the `Curation_scripts/` directory. They process the Esaki 2024 and Varma 2012 MDCKII-LE datasets.
 
 | Script | Input | Processing and output |
 | --- | --- | --- |
